@@ -183,7 +183,7 @@ function onFilenameInput(event) {
             </button>
 
             <span v-if="copied" class="small text-success align-self-center"
-                >Copied!</span
+                >Copied to clipboard</span
             >
         </div>
     </div>
@@ -206,7 +206,7 @@ function onFilenameInput(event) {
 }
 
 .export-minify-toggle.is-on {
-    background-color: rgba(var(--creator-primary-rgb), 0.2);
+    background-color: var(--purple-background-medium);
     opacity: 1;
 }
 

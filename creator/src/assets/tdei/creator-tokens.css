@@ -1,0 +1,65 @@
+/** @format */
+
+/*
+ * Creator additions to the TDEI Design System tokens (tdei/tokens.css):
+ * the disabled colour and a dark theme built from the TDEI purples.
+ * The design system itself only defines a light theme.
+ */
+
+:root {
+  --disabled-background: #ccc;
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --disabled-background: #4a4458;
+  --brand-primary: #c4a8f5;
+  --brand-accent: #d9c8fa;
+  --primary-color: var(--brand-primary);
+  --primary-color-dark: var(--brand-primary);
+  --on-brand-primary: #1b0a38;
+  --header-background: #32006e;
+  --tdei-purple: #a97bf5;
+  --tdei-blue: #8d9be0;
+  --tdei-green: #6cc3c5;
+  --tdei-cyan: #7fd4d8;
+  --tdei-maroon: #e2737a;
+  --tdei-maroon-hover: #ec8d93;
+  --purple-background-light: #221a31;
+  --purple-background-medium: #2b2140;
+  --purple-background-dark: #3a2c55;
+  --purple-background-subtle: #1c1628;
+  --purple-border-soft: #4a3b66;
+  --primary-soft: #2b2140;
+  --navy-text: #ece7f7;
+  --charcoal-text: #f4f1fa;
+  --body-text: #d9d4e4;
+  --secondary-color: #aea8c0;
+  --text-navy: #ece7f7;
+  --text-secondary: #aea8c0;
+  --text-disabled: #8a849c;
+  --bg-light: #121017;
+  --surface-card: #1b1824;
+  --surface-subtle: #17141f;
+  --border-color: #3b3549;
+  --card-border: #302a3d;
+  --border-card: #302a3d;
+  --border-subtle: #3b3549;
+  --border-strong: #4a4458;
+  --color-success: #5cc98a;
+  --color-success-bg: #12301f;
+  --color-warning: #f0a35c;
+  --color-warning-bg: #35230f;
+  --color-danger: #f17a85;
+  --color-danger-bg: #3a161b;
+  --notice-background: #3a161b;
+  --color-info: #6aa8f5;
+  --color-info-bg: #13243d;
+  --color-focus-ring: #5aa0ff;
+  --status-completed-text: #6fd3a8;
+  --status-in-progress-text: #7cc4ef;
+  --status-warning-text: #e8c46a;
+  --shadow-card: 0px 1px 12px #00000073;
+  --shadow-dropdown: 0 8px 16px #00000080;
+  --shadow-raised: 0 4px 12px #0009;
+  --shadow-focus-input: 0 0 0 0.25rem #c4a8f54d;
+}

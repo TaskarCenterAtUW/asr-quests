@@ -434,7 +434,17 @@ function toggleQuest(questIndex) {
                             aria-label="Close dependency view"
                             @click="showDepGraph = false"
                         >
-                            ✕
+                            <svg
+                                aria-hidden="true"
+                                width="12"
+                                height="12"
+                                viewBox="0 0 16 16"
+                                fill="currentColor"
+                            >
+                                <path
+                                    d="M2.15 2.15a.5.5 0 0 1 .7 0L8 7.29l5.15-5.14a.5.5 0 0 1 .7.7L8.71 8l5.14 5.15a.5.5 0 0 1-.7.7L8 8.71l-5.15 5.14a.5.5 0 0 1-.7-.7L7.29 8 2.15 2.85a.5.5 0 0 1 0-.7z"
+                                />
+                            </svg>
                         </button>
                     </div>
                     <div class="ql-dep-panel-body">
@@ -453,16 +463,11 @@ function toggleQuest(questIndex) {
 
 /* ── Inline dependency panel ──────────────────────────────── */
 .ql-dep-panel {
-    border: 1px solid var(--creator-surface-border, rgba(88, 35, 173, 0.18));
-    border-top: 3px solid rgba(var(--creator-primary-rgb, 95, 34, 201), 0.35);
-    border-radius: 0 0 var(--creator-radius-md, 0.75rem)
-        var(--creator-radius-md, 0.75rem);
+    border: 1px solid var(--creator-surface-border);
+    border-top: 3px solid var(--creator-divider);
+    border-radius: 0 0 var(--creator-radius-md) var(--creator-radius-md);
     margin-top: -1px;
-    background: linear-gradient(
-        180deg,
-        rgba(var(--creator-primary-rgb, 95, 34, 201), 0.035),
-        var(--creator-canvas, #f8f5ff)
-    );
+    background: var(--creator-canvas);
     overflow: hidden;
     animation: ql-dep-slide-in 0.18s ease;
 }
@@ -483,28 +488,30 @@ function toggleQuest(questIndex) {
     align-items: center;
     justify-content: space-between;
     padding: 0.55rem 0.85rem;
-    background: rgba(var(--creator-primary-rgb, 95, 34, 201), 0.06);
-    border-bottom: 1px solid rgba(var(--creator-primary-rgb, 95, 34, 201), 0.1);
+    background: var(--creator-primary-soft);
+    border-bottom: 1px solid var(--creator-divider);
 }
 
 .ql-dep-panel-label {
     font-size: 0.78rem;
-    color: var(--creator-ink-soft, #6b7280);
+    color: var(--creator-ink-soft);
 }
 
 .ql-dep-panel-label strong {
-    font-family: var(--creator-mono-font, monospace);
-    color: rgba(var(--creator-primary-rgb, 95, 34, 201), 0.9);
+    font-family: var(--creator-mono-font);
+    color: var(--creator-primary);
 }
 
 .ql-dep-panel-close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     background: none;
     border: none;
-    padding: 0.15rem 0.45rem;
-    border-radius: var(--creator-radius-sm, 0.375rem);
-    font-size: 0.8rem;
+    padding: 0.35rem;
+    border-radius: var(--creator-radius-sm);
     line-height: 1;
-    color: var(--creator-ink-muted, #9ca3af);
+    color: var(--creator-ink-muted);
     cursor: pointer;
     transition:
         background 0.15s,
@@ -512,13 +519,13 @@ function toggleQuest(questIndex) {
 }
 
 .ql-dep-panel-close:hover {
-    background: rgba(var(--creator-primary-rgb, 95, 34, 201), 0.1);
-    color: var(--creator-ink, #20142f);
+    background: var(--creator-primary-soft-strong);
+    color: var(--creator-heading);
 }
 
 .ql-dep-panel-close:focus-visible {
-    outline: 2px solid rgba(var(--creator-primary-rgb, 95, 34, 201), 0.6);
-    outline-offset: 2px;
+    outline: 2px solid var(--creator-focus-ring);
+    outline-offset: 1px;
 }
 
 .ql-dep-toggle-icon {

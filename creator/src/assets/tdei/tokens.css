@@ -1,0 +1,150 @@
+/* TDEI — generated from tokens.json */
+:root, [data-theme="light"] {
+  --brand-primary: #32006e;
+  --brand-accent: #4b2e83;
+  --primary-color: var(--brand-primary);
+  --primary-color-dark: var(--brand-primary);
+  --tdei-blue: #586ab5;
+  --tdei-green: #479fa1;
+  --tdei-cyan: #59c3c8;
+  --tdei-maroon: #c84349;
+  --tdei-maroon-hover: #b0383e;
+  --purple-background-light: #f4f0fb;
+  --purple-background-medium: #ebe4f6;
+  --purple-background-dark: #ddd2ee;
+  --purple-border-soft: #d8d1e9;
+  --navy-text: #162848;
+  --charcoal-text: #111827;
+  --body-text: #374151;
+  --secondary-color: #5f647a;
+  --border-color: #dee2e6;
+  --card-border: #eeeeee;
+  --bg-light: #f8f8f8;
+  --white: #ffffff;
+  --color-success: #008000;
+  --color-success-bg: #e6f4ea;
+  --color-warning: #c65d03;
+  --color-warning-bg: #fef7e0;
+  --color-danger: #dc3545;
+  --color-danger-bg: #fce8e6;
+  --notice-background: #f8d7da;
+  --color-info: #0969da;
+  --color-info-bg: #e8f0fe;
+  --color-focus-ring: #2684ff;
+  --dropdown-active-bg: #e2f0f8;
+  --dropdown-active-text: #2f3661;
+  --tdei-purple: #873ef2;
+  --tdei-light-yellow: #e7e8b8;
+  --primary-hover: #421178;
+  --primary-soft: #f1eeff;
+  --purple-background-subtle: #faf7ff;
+  --text-navy: #1a1e3d;
+  --text-secondary: #5a607b;
+  --text-disabled: #8a91ab;
+  --tooltip-surface: var(--text-navy);
+  --surface-card: #ffffff;
+  --surface-subtle: #fbfcff;
+  --surface-badge-muted: #0015800a;
+  --border-strong: #d6d6d6;
+  --border-badge-muted: #0011661a;
+  --border-control-muted: rgba(95, 100, 122, 0.22);
+  --border-card: #e5e7f0;
+  --border-subtle: #dfe2ef;
+  --progress-border: #d9ddf0;
+  --progress-track: #ebedf6;
+  --progress-fill: #4e5fe0;
+  --link-text: #5578d9;
+  --hero-gradient-start: #eeeaff;
+  --hero-gradient-end: #f9f4ff;
+  --status-completed-text: #067a57;
+  --status-completed-surface: #f6fcfa;
+  --status-completed-border: #d4e4dd;
+  --status-in-progress-text: #1a74a8;
+  --status-in-progress-surface: #f4fbff;
+  --status-in-progress-border: #c8e0ee;
+  --status-draft-text: #8f6c1a;
+  --status-draft-surface: #fffcf5;
+  --status-draft-border: #e9e1d3;
+  --status-warning-text: #8a6300;
+  --status-warning-surface: #fffaf0;
+  --status-warning-border: #ead9ad;
+  --task-ready-mapping: #fde9aa;
+  --task-ready-validation: #a8d8f8;
+  --task-remap: #f8be90;
+  --task-completed: #aae8cd;
+  --danger-red: #c7393a;
+  --review-create-color: #39dbc0;
+  --review-modify-color: #db950a;
+  --review-delete-color: #cc2c47;
+  --review-create-text: #157565;
+  --review-delete-text: #bf2943;
+  --shadow-card: 0px 1px 12px #0000000d;
+  --shadow-detail: 0px 1px 6px #33333314;
+  --shadow-raised: 0 4px 12px rgba(0, 0, 0, 0.2);
+  --shadow-header: 0 3px 6px rgba(0, 0, 0, 0.16);
+  --shadow-control: 0 1px 6px rgba(0, 0, 0, 0.05);
+  --shadow-project-card: 0 3px 6px rgba(0, 0, 0, 0.05);
+  --shadow-project-card-hover: 0 13.6px 28.8px rgba(26, 30, 61, 0.12);
+  --shadow-dropdown: 0 8px 16px rgba(0, 0, 0, 0.15);
+  --shadow-focus-input: 0 0 0 0.25rem rgba(135, 62, 242, 0.25);
+}
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --radius-control: 4px;
+  --radius-detail: 5px;
+  --radius-project-card: 10px;
+  --radius-card: 8px;
+  --radius-chip: 20px;
+  --radius-pill: 100px;
+  --font-sans: "Open Sans", "Atkinson Hyperlegible Next", sans-serif;
+  --font-display: "Montserrat", "Atkinson Hyperlegible Next", sans-serif;
+  --font-mono: "JetBrains Mono", "Atkinson Hyperlegible Mono", monospace;
+}
+.form-title { font-family: var(--font-display); font-size: 26px; line-height: 1.5; font-weight: 300; }
+.page-header-title { font-family: var(--font-display); font-size: 24px; line-height: 1.5; font-weight: 700; }
+.section-title { font-family: var(--font-display); font-size: 20px; line-height: 1.5; font-weight: 700; }
+.sub-section-title { font-family: var(--font-display); font-size: 16px; line-height: 1.5; font-weight: 700; }
+.page-header-subtitle { font-family: var(--font-display); font-size: 14px; line-height: 1.5; font-weight: 400; }
+.tdei-bold-name { font-family: var(--font-sans); font-size: 16px; line-height: 1.5; font-weight: 700; }
+.body { font-family: var(--font-sans); font-size: 14px; line-height: 1.5; font-weight: 400; }
+.tdei-name-desc { font-family: var(--font-sans); font-size: 14px; line-height: 1.5; font-weight: 400; }
+.tdei-hint-text { font-family: var(--font-sans); font-size: 14px; line-height: 1.5; font-weight: 400; font-style: italic; }
+.badge { font-family: var(--font-sans); font-size: 12px; line-height: 1.5; font-weight: 600; }
+.tdei-page-title-lg { font-family: var(--font-sans); font-size: 34.4px; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; }
+.ws-page-header-title { font-family: var(--font-sans); font-size: 20px; line-height: 1.5; font-weight: 700; }
+.navbar-brand { font-family: var(--font-display); font-size: 19.2px; line-height: 1.1; font-weight: 500; }
+.tdei-page-subtitle-body { font-family: var(--font-sans); font-size: 16px; line-height: 1.35; font-weight: 400; }
+.tdei-list-title { font-family: var(--font-sans); font-size: 16px; line-height: 1.45; font-weight: 700; }
+.tdei-inline-filter-label { font-family: var(--font-sans); font-size: 16px; line-height: 1; font-weight: 500; }
+.tdei-list-meta-label { font-family: var(--font-sans); font-size: 14px; line-height: 1.25; font-weight: 400; }
+.tdei-list-meta-value { font-family: var(--font-sans); font-size: 14px; line-height: 1.3; font-weight: 600; }
+.tdei-list-progress-copy { font-family: var(--font-sans); font-size: 14px; line-height: 1.25; font-weight: 600; }
+.api-key { font-family: var(--font-mono); font-size: 13px; line-height: 1.5; font-weight: 400; }
+@font-face { font-family: "Open Sans"; src: url("fonts/OpenSans-Light.ttf") format("truetype"); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: "Open Sans"; src: url("fonts/OpenSans-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Open Sans"; src: url("fonts/OpenSans-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Open Sans"; src: url("fonts/OpenSans-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Open Sans"; src: url("fonts/OpenSans-SemiBold.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Open Sans"; src: url("fonts/OpenSans-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Montserrat"; src: url("fonts/Montserrat-Light.ttf") format("truetype"); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: "Montserrat"; src: url("fonts/Montserrat-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Montserrat"; src: url("fonts/Montserrat-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Montserrat"; src: url("fonts/Montserrat-SemiBold.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Montserrat"; src: url("fonts/Montserrat-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url("fonts/AtkinsonHyperlegibleNext-Light.ttf") format("truetype"); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url("fonts/AtkinsonHyperlegibleNext-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url("fonts/AtkinsonHyperlegibleNext-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url("fonts/AtkinsonHyperlegibleNext-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url("fonts/AtkinsonHyperlegibleNext-SemiBold.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url("fonts/AtkinsonHyperlegibleNext-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Atkinson Hyperlegible Mono"; src: url("fonts/AtkinsonHyperlegibleMono-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Atkinson Hyperlegible Mono"; src: url("fonts/AtkinsonHyperlegibleMono-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Atkinson Hyperlegible Mono"; src: url("fonts/AtkinsonHyperlegibleMono-SemiBold.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: swap; }
