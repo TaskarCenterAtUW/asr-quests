@@ -149,8 +149,8 @@ watch(
     >
         <a class="skip-link" href="#app-main">Skip to main content</a>
 
-        <nav class="navbar creator-navbar shadow-sm">
-            <div class="container-fluid px-3 py-2 gap-3 align-items-center">
+        <nav class="navbar creator-navbar">
+            <div class="container-fluid gap-3 align-items-center">
                 <div
                     class="d-flex align-items-center gap-3 flex-grow-1 min-w-0"
                 >
@@ -160,10 +160,10 @@ watch(
                         class="creator-brand-icon flex-shrink-0"
                     />
                     <div class="min-w-0">
-                        <div class="navbar-brand mb-0 fw-semibold">
+                        <div class="navbar-brand mb-0">
                             Quest Definition Creator
                         </div>
-                        <div class="small creator-status text-white-50">
+                        <div class="creator-status">
                             AVIV ScoutRoute Long Form Quest Definition Creator
                         </div>
                     </div>
@@ -290,21 +290,30 @@ watch(
     left: 0.75rem;
     z-index: 1050;
     padding: 0.5rem 0.75rem;
-    color: var(--bs-white);
-    background: var(--bs-dark);
-    border-radius: 0.6rem;
+    color: var(--white);
+    background: var(--creator-header-bg);
+    border-radius: var(--radius-control);
+    font-weight: 600;
 }
 
 .skip-link:focus {
     top: 0.75rem;
 }
 
+.skip-link:focus-visible {
+    outline: 2px solid var(--color-focus-ring);
+    outline-offset: 1px;
+}
+
 .creator-status {
     max-width: 34rem;
+    margin-top: 2px;
+    font-size: 12px;
+    color: var(--creator-on-header);
 }
 
 .creator-navbar :deep(.navbar-brand) {
-    color: var(--bs-white);
+    color: var(--creator-on-header);
 }
 
 .creator-nav-actions {

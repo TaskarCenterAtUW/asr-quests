@@ -72,9 +72,9 @@ watch(
     justify-content: center;
     width: 3rem;
     height: 3rem;
-    border: 1px solid rgba(var(--bs-danger-rgb), 0.45);
+    border: 1px solid var(--color-danger);
     border-radius: var(--creator-radius-md);
-    background: rgba(var(--bs-danger-rgb), 0.08);
+    background: var(--color-danger-bg);
     color: var(--bs-danger);
 }
 

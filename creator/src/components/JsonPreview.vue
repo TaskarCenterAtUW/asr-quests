@@ -94,14 +94,9 @@ const lines = computed(() => prettyJson.value.split("\n").map(syntaxHighlight));
     padding: 0.6rem 0;
     font-size: 0.8rem;
     line-height: 1.6;
-    background: color-mix(
-        in srgb,
-        var(--creator-surface-muted) 80%,
-        transparent
-    );
+    background: var(--creator-surface-muted);
     border: 1px solid var(--creator-surface-border);
     border-radius: var(--creator-radius-md);
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
     color: var(--creator-ink-soft);
     font-family: var(--creator-mono-font);
 }

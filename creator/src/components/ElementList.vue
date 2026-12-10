@@ -784,7 +784,7 @@ watch(
                             >
                                 {{
                                     elements.length === 0
-                                        ? "Add an element to get started!"
+                                        ? "Add an element to get started."
                                         : "Select an element to edit it."
                                 }}
                             </div>
@@ -1165,11 +1165,14 @@ watch(
     padding: 0;
 }
 
-.creator-card-info-btn:hover,
+.creator-card-info-btn:hover {
+    color: var(--creator-primary);
+}
+
 .creator-card-info-btn:focus-visible {
-    color: var(--creator-primary, #7c3aed);
-    outline: 1.5px solid var(--creator-primary, #7c3aed);
-    outline-offset: 2px;
+    color: var(--creator-primary);
+    outline: 2px solid var(--creator-focus-ring);
+    outline-offset: 1px;
 }
 
 .creator-card-tooltip {
