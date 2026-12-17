@@ -411,10 +411,21 @@ function isChoiceChecked(dependency, choiceValue) {
             >
                 <button
                     type="button"
-                    class="btn btn-sm btn-outline-primary py-1 px-2"
+                    class="btn btn-sm btn-outline-primary py-1 px-2 d-inline-flex align-items-center gap-2"
                     @click="addCondition"
                 >
-                    + Add condition
+                    <svg
+                        aria-hidden="true"
+                        class="creator-line-icon"
+                        viewBox="0 0 24 24"
+                        width="14"
+                        height="14"
+                        fill="none"
+                    >
+                        <path d="M12 5v14" />
+                        <path d="M5 12h14" />
+                    </svg>
+                    Add Condition
                 </button>
             </div>
         </div>

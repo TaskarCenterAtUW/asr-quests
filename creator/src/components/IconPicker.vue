@@ -194,11 +194,21 @@ watch(open, (isOpen) => {
             <button
                 v-if="selected"
                 type="button"
-                class="btn btn-sm btn-outline-danger"
+                class="btn btn-sm btn-outline-danger creator-icon-action"
                 @click="clear"
                 aria-label="Clear icon"
             >
-                &times;
+                <svg
+                    aria-hidden="true"
+                    class="creator-line-icon"
+                    viewBox="0 0 24 24"
+                    width="14"
+                    height="14"
+                    fill="none"
+                >
+                    <path d="M18 6 6 18" />
+                    <path d="m6 6 12 12" />
+                </svg>
             </button>
         </div>
 

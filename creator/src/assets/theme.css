@@ -214,9 +214,10 @@ a:hover {
 .creator-navbar .navbar-brand {
   font-family: var(--creator-display-font);
   padding: 0;
-  font-size: 19.2px;
-  line-height: 1.1;
-  font-weight: 500 !important;
+  font-size: 16px;
+  line-height: 1.2;
+  font-weight: 700 !important;
+  letter-spacing: 0.3px;
 }
 .creator-brand-icon {
   border-radius: 50%;
@@ -227,9 +228,16 @@ a:hover {
   padding: 0;
   box-shadow: 0 0 0 2px var(--white);
 }
+.creator-navbar {
+  --creator-header-outline: color-mix(
+    in srgb,
+    var(--creator-on-header) 60%,
+    transparent
+  );
+}
 .creator-navbar .btn-outline-light {
   --bs-btn-color: var(--creator-on-header);
-  --bs-btn-border-color: var(--creator-on-header);
+  --bs-btn-border-color: var(--creator-header-outline);
   --bs-btn-hover-color: var(--creator-header-bg);
   --bs-btn-hover-bg: var(--creator-on-header);
   --bs-btn-hover-border-color: var(--creator-on-header);
@@ -252,7 +260,7 @@ a:hover {
 }
 .creator-theme-group {
   height: var(--creator-control-height-sm);
-  border: 1px solid var(--creator-on-header);
+  border: 1px solid var(--creator-header-outline);
   border-radius: var(--radius-control);
   padding: 2px;
   display: inline-flex;
@@ -596,6 +604,14 @@ textarea.form-control {
 .creator-icon-action svg {
   fill: currentColor;
 }
+svg.creator-line-icon {
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
 .creator-add-button {
   white-space: nowrap;
   align-items: center;
@@ -609,9 +625,6 @@ textarea.form-control {
   color: var(--creator-primary);
   border-radius: 50%;
   place-items: center;
-  font-size: 1rem;
-  font-weight: 700;
-  line-height: 1;
   display: inline-grid;
 }
 .btn-outline-primary .creator-button-plus,

@@ -183,8 +183,17 @@ function toggleQuest(questIndex) {
                     aria-label="Add quest"
                 >
                     <span class="creator-button-plus" aria-hidden="true"
-                        >+</span
-                    >
+                        ><svg
+                            aria-hidden="true"
+                            class="creator-line-icon"
+                            viewBox="0 0 24 24"
+                            width="14"
+                            height="14"
+                            fill="none"
+                        >
+                            <path d="M12 5v14" />
+                            <path d="M5 12h14" /></svg
+                    ></span>
                     <span>Add Quest</span>
                 </button>
 

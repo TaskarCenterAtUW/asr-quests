@@ -307,7 +307,19 @@ const children = computed(() => {
                         </span>
                     </div>
 
-                    <div class="dg-inline-arrow" aria-hidden="true">→</div>
+                    <div class="dg-inline-arrow" aria-hidden="true">
+                        <svg
+                            aria-hidden="true"
+                            class="creator-line-icon"
+                            viewBox="0 0 24 24"
+                            width="14"
+                            height="14"
+                            fill="none"
+                        >
+                            <path d="M5 12h14" />
+                            <path d="m12 5 7 7-7 7" />
+                        </svg>
+                    </div>
 
                     <div
                         class="dg-condition-group"
@@ -388,7 +400,17 @@ const children = computed(() => {
                             </div>
 
                             <div class="dg-inline-arrow" aria-hidden="true">
-                                →
+                                <svg
+                                    aria-hidden="true"
+                                    class="creator-line-icon"
+                                    viewBox="0 0 24 24"
+                                    width="14"
+                                    height="14"
+                                    fill="none"
+                                >
+                                    <path d="M5 12h14" />
+                                    <path d="m12 5 7 7-7 7" />
+                                </svg>
                             </div>
 
                             <div
@@ -435,7 +457,18 @@ const children = computed(() => {
             <!-- Connector -->
             <div class="dg-connector" aria-hidden="true">
                 <div class="dg-connector-line"></div>
-                <div class="dg-connector-tip">▼</div>
+                <div class="dg-connector-tip">
+                    <svg
+                        aria-hidden="true"
+                        class="creator-line-icon"
+                        viewBox="0 0 24 24"
+                        width="14"
+                        height="14"
+                        fill="none"
+                    >
+                        <path d="m6 9 6 6 6-6" />
+                    </svg>
+                </div>
             </div>
 
             <!-- ── Section 2: Selected Quest ──────────────────── -->
@@ -473,7 +506,18 @@ const children = computed(() => {
             <!-- Connector -->
             <div class="dg-connector" aria-hidden="true">
                 <div class="dg-connector-line"></div>
-                <div class="dg-connector-tip">▼</div>
+                <div class="dg-connector-tip">
+                    <svg
+                        aria-hidden="true"
+                        class="creator-line-icon"
+                        viewBox="0 0 24 24"
+                        width="14"
+                        height="14"
+                        fill="none"
+                    >
+                        <path d="m6 9 6 6 6-6" />
+                    </svg>
+                </div>
             </div>
 
             <!-- ── Section 3: Children ─────────────────────────── -->
@@ -552,7 +596,19 @@ const children = computed(() => {
                             </div>
                         </div>
 
-                        <div class="dg-inline-arrow" aria-hidden="true">→</div>
+                        <div class="dg-inline-arrow" aria-hidden="true">
+                            <svg
+                                aria-hidden="true"
+                                class="creator-line-icon"
+                                viewBox="0 0 24 24"
+                                width="14"
+                                height="14"
+                                fill="none"
+                            >
+                                <path d="M5 12h14" />
+                                <path d="m12 5 7 7-7 7" />
+                            </svg>
+                        </div>
 
                         <button
                             type="button"
@@ -734,10 +790,10 @@ const children = computed(() => {
 }
 
 .dg-connector-tip {
-    font-size: 0.6rem;
+    display: flex;
     color: var(--creator-divider);
     line-height: 1;
-    margin-top: -1px;
+    margin-top: -5px;
 }
 
 /* ── Quest cards (clickable) ──────────────────────────────── */
@@ -874,11 +930,16 @@ const children = computed(() => {
 
 /* ── Inline arrow between elements in a row ───────────────── */
 .dg-inline-arrow {
-    font-size: 1.1rem;
+    display: flex;
     color: var(--creator-ink-muted);
     flex-shrink: 0;
     line-height: 1;
     align-self: center;
+}
+
+.dg-inline-arrow svg {
+    width: 18px;
+    height: 18px;
 }
 
 /* ── Single prerequisite row ──────────────────────────────── */
