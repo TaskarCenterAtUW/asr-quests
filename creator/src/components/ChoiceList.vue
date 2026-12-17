@@ -107,10 +107,21 @@ function moveChoiceDown(choiceIndex) {
                 ref="addChoiceButton"
                 :id="`add-choice-${elementIndex}-${questIndex}`"
                 type="button"
-                class="btn btn-sm btn-primary"
+                class="btn btn-sm btn-primary d-inline-flex align-items-center gap-2"
                 @click="addChoice"
             >
-                + Add Choice
+                <svg
+                    aria-hidden="true"
+                    class="creator-line-icon"
+                    viewBox="0 0 24 24"
+                    width="14"
+                    height="14"
+                    fill="none"
+                >
+                    <path d="M12 5v14" />
+                    <path d="M5 12h14" />
+                </svg>
+                Add Choice
             </button>
         </div>
 
@@ -162,16 +173,26 @@ function moveChoiceDown(choiceIndex) {
                     </span>
                     <button
                         type="button"
-                        class="btn btn-sm btn-outline-secondary"
+                        class="btn btn-sm btn-outline-secondary creator-icon-action"
                         :disabled="choiceIndex === 0"
                         :aria-label="`Move choice ${choiceIndex + 1} up`"
                         @click="moveChoiceUp(choiceIndex)"
                     >
-                        ↑
+                        <svg
+                            aria-hidden="true"
+                            class="creator-line-icon"
+                            viewBox="0 0 24 24"
+                            width="14"
+                            height="14"
+                            fill="none"
+                        >
+                            <path d="M12 19V5" />
+                            <path d="m5 12 7-7 7 7" />
+                        </svg>
                     </button>
                     <button
                         type="button"
-                        class="btn btn-sm btn-outline-secondary"
+                        class="btn btn-sm btn-outline-secondary creator-icon-action"
                         :disabled="
                             choiceIndex ===
                             quest.quest_answer_choices.length - 1
@@ -179,7 +200,17 @@ function moveChoiceDown(choiceIndex) {
                         :aria-label="`Move choice ${choiceIndex + 1} down`"
                         @click="moveChoiceDown(choiceIndex)"
                     >
-                        ↓
+                        <svg
+                            aria-hidden="true"
+                            class="creator-line-icon"
+                            viewBox="0 0 24 24"
+                            width="14"
+                            height="14"
+                            fill="none"
+                        >
+                            <path d="M12 5v14" />
+                            <path d="m19 12-7 7-7-7" />
+                        </svg>
                     </button>
                     <button
                         type="button"

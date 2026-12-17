@@ -194,11 +194,21 @@ watch(open, (isOpen) => {
             <button
                 v-if="selected"
                 type="button"
-                class="btn btn-sm btn-outline-danger"
+                class="btn btn-sm btn-outline-danger creator-icon-action"
                 @click="clear"
                 aria-label="Clear icon"
             >
-                &times;
+                <svg
+                    aria-hidden="true"
+                    class="creator-line-icon"
+                    viewBox="0 0 24 24"
+                    width="14"
+                    height="14"
+                    fill="none"
+                >
+                    <path d="M18 6 6 18" />
+                    <path d="m6 6 12 12" />
+                </svg>
             </button>
         </div>
 
@@ -288,7 +298,7 @@ watch(open, (isOpen) => {
 .creator-icon-picker-dialog {
     border: 1px solid var(--creator-surface-border);
     border-radius: var(--creator-radius-md);
-    background: color-mix(in srgb, var(--creator-surface) 94%, transparent);
+    background: var(--creator-surface);
     box-shadow: var(--creator-shadow-soft);
 }
 
@@ -300,8 +310,8 @@ watch(open, (isOpen) => {
     height: 2.75rem;
     flex-shrink: 0;
     border-radius: 50%;
-    border: 1.5px solid rgba(var(--creator-primary-rgb), 0.35);
-    background: rgba(var(--creator-primary-rgb), 0.08);
+    border: 1.5px solid var(--creator-divider);
+    background: var(--creator-primary-soft);
     overflow: hidden;
     position: relative;
 }
@@ -364,7 +374,7 @@ watch(open, (isOpen) => {
     border-radius: 50%;
     flex-shrink: 0;
     overflow: hidden;
-    border: 1.5px solid rgba(var(--creator-primary-rgb), 0.35);
+    border: 1.5px solid var(--creator-divider);
     background: transparent;
     box-shadow: none;
 }
@@ -374,7 +384,7 @@ watch(open, (isOpen) => {
 }
 
 .creator-icon-option--selected {
-    outline: 2.5px solid var(--creator-primary, #7c3aed);
+    outline: 2px solid var(--creator-primary);
     outline-offset: 2px;
 }
 </style>

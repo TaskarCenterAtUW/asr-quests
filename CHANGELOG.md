@@ -6,6 +6,19 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/), and this project adheres to [Semantic Versioning](https://semver.org/) and [Conventional Commits](https://www.conventionalcommits.org/).
 
+## Creator: [Unreleased]
+
+### Changed
+
+- Restyled the Creator with the TDEI Design System colours, fonts, corners and shadows in light, dark and auto themes
+- Changed the header logo to a round icon with a white ring, and set the header title and buttons to the design system's header style
+- Replaced text arrows, plus signs and close marks with line icons
+- Changed "Copied!" to "Copied to clipboard" and "Add condition" to "Add Condition"
+
+### Added
+
+- Added visible keyboard focus rings to the skip link, element info button and dependency panel close button
+
 ## Creator: [v0.12.3] - 2026-11-15
 
 ### Fixed
