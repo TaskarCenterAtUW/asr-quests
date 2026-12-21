@@ -398,9 +398,28 @@ watch(
                                 :aria-label="`${isExpanded(i) ? 'Collapse' : 'Expand'} quests for ${el.element_type || 'this element'}`"
                                 @click.stop="toggleElementExpanded(i)"
                             >
-                                <span aria-hidden="true">{{
-                                    isExpanded(i) ? "▾" : "▸"
-                                }}</span>
+                                <svg
+                                    v-if="isExpanded(i)"
+                                    aria-hidden="true"
+                                    class="creator-line-icon"
+                                    viewBox="0 0 24 24"
+                                    width="14"
+                                    height="14"
+                                    fill="none"
+                                >
+                                    <path d="m6 9 6 6 6-6" />
+                                </svg>
+                                <svg
+                                    v-else
+                                    aria-hidden="true"
+                                    class="creator-line-icon"
+                                    viewBox="0 0 24 24"
+                                    width="14"
+                                    height="14"
+                                    fill="none"
+                                >
+                                    <path d="m9 18 6-6-6-6" />
+                                </svg>
                             </button>
                             <span
                                 v-else
@@ -560,8 +579,17 @@ watch(
                     aria-label="Add element"
                 >
                     <span class="creator-button-plus" aria-hidden="true"
-                        >+</span
-                    >
+                        ><svg
+                            aria-hidden="true"
+                            class="creator-line-icon"
+                            viewBox="0 0 24 24"
+                            width="14"
+                            height="14"
+                            fill="none"
+                        >
+                            <path d="M12 5v14" />
+                            <path d="M5 12h14" /></svg
+                    ></span>
                     <span>Add Element</span>
                 </button>
             </div>
@@ -784,7 +812,7 @@ watch(
                             >
                                 {{
                                     elements.length === 0
-                                        ? "Add an element to get started!"
+                                        ? "Add an element to get started."
                                         : "Select an element to edit it."
                                 }}
                             </div>
@@ -984,6 +1012,9 @@ watch(
 }
 
 .creator-tree-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     width: 2rem;
     height: 2rem;
 }
@@ -1165,11 +1196,14 @@ watch(
     padding: 0;
 }
 
-.creator-card-info-btn:hover,
+.creator-card-info-btn:hover {
+    color: var(--creator-primary);
+}
+
 .creator-card-info-btn:focus-visible {
-    color: var(--creator-primary, #7c3aed);
-    outline: 1.5px solid var(--creator-primary, #7c3aed);
-    outline-offset: 2px;
+    color: var(--creator-primary);
+    outline: 2px solid var(--creator-focus-ring);
+    outline-offset: 1px;
 }
 
 .creator-card-tooltip {

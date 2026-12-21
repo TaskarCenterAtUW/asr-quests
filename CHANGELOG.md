@@ -6,6 +6,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/), and this project adheres to [Semantic Versioning](https://semver.org/) and [Conventional Commits](https://www.conventionalcommits.org/).
 
+## Creator: [v0.13.0] - 2026-12-21
+
+### Changed
+
+- Restyled the LFQD Creator to more closely follow the TDEI Design System
+
 ## Creator: [v0.12.3] - 2026-11-15
 
 ### Fixed
